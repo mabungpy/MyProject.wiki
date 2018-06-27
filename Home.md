@@ -2,13 +2,18 @@
 
 * Hello world 예제
 
-'''
-
+```
 public class Test_01 {
+
 	public static void main(String[] args) {
 		int num = 13411133;
-	        System.out.println(num/100 +"00");
+		
+		System.out.println(num/100 +"00");
+		
+		
+
 	}
+
 }
 
-'''
+```
